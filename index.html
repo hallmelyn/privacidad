@@ -80,7 +80,7 @@
   <nav class="idiomas"><span aria-current="page">English</span> · <a href="es.html">Español</a></nav>
   <p class="producto">Goblin Helper</p>
   <h1>Privacy Policy</h1>
-  <p class="fecha">Last updated: 26 November 2026</p>
+  <p class="fecha">Last updated: 29 November 2026</p>
 </header>
 
 <div class="nota fuerte">
@@ -111,7 +111,7 @@ in the app under <em>Profile</em> or <em>Goblin Library → How it learns</em>, 
 them ships turned off.</p>
 
 <table>
-  <caption>The nine switches, what each one allows and where it is</caption>
+  <caption>The ten switches, what each one allows and where it is</caption>
   <thead>
     <tr><th>Switch</th><th>What it allows</th><th>Where</th><th>Default</th></tr>
   </thead>
@@ -124,11 +124,12 @@ them ships turned off.</p>
     <tr><td>Anonymous usage statistics</td><td>Sending a weekly summary of which features were used (explained below)</td><td>Profile</td><td class="estado">Off</td></tr>
     <tr><td>Tips written by the AI</td><td>Asking your AI provider for tips (sends a request out; with Ollama nothing leaves)</td><td>Goblin Library → How it learns</td><td class="estado">Off</td></tr>
     <tr><td>Look things up on wikis</td><td>Searching Wikipedia, and the game wikis you add, for the topic you type when building a shelf (sends a request out)</td><td>Goblin Library → How it learns</td><td class="estado">Off</td></tr>
+    <tr><td>Documents with the internet AI</td><td>With an AI provider on the internet, sending it the paragraphs of your PDFs in “My documents” that are needed to write a tip or to answer in the chat (explained below)</td><td>Goblin Library → How it learns</td><td class="estado">Off</td></tr>
     <tr><td>Shared tips database</td><td>Sending your thumbs and your game-wiki choices, and downloading approved tips (explained below)</td><td>Goblin Library → How it learns</td><td class="estado">Off</td></tr>
   </tbody>
 </table>
 
-<p>There is a seventh switch, separate from these, which decides something different:
+<p>There is one more switch, separate from these, which decides something different:
 <strong>whether what the app already knows about your machine may be sent to an AI provider on
 the internet.</strong> It is also off by default. See <a href="#ia">The AI assistant</a>.</p>
 
@@ -288,6 +289,16 @@ subject to their privacy policy, not ours.</p>
   the game you are playing. That <strong>only happens if you switch on “share context with
   cloud AI”</strong>, which is off by default. With it off, your question still gets answered;
   it is just answered without knowing anything about you.</p>
+</div>
+
+<div class="nota">
+  <p><strong>Your documents are a separate decision too.</strong> The PDFs you add in <em>Goblin
+  Library → My documents</em> are read on your computer: the file is never copied or uploaded.
+  With Ollama, their text never leaves your machine. With a provider on the internet, their text
+  <strong>only travels if you switch on “Documents with the internet AI”</strong>, which is off
+  by default, and then the paragraphs needed for each request go to that provider — one passage
+  to write a tip, or the ones closest to your question in the chat — never the whole PDF. What is
+  written from one of your documents never goes to the shared tips database.</p>
 </div>
 
 <h2 id="sugerencias">Suggestions and bug reports</h2>
