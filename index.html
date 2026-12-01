@@ -80,7 +80,7 @@
   <nav class="idiomas"><span aria-current="page">English</span> · <a href="es.html">Español</a></nav>
   <p class="producto">Goblin Helper</p>
   <h1>Privacy Policy</h1>
-  <p class="fecha">Last updated: 29 November 2026</p>
+  <p class="fecha">Last updated: 1 December 2026</p>
 </header>
 
 <div class="nota fuerte">
@@ -88,12 +88,15 @@
   account, no sign-up, and nothing about you is sent to us in the background.
   Every feature that could read something about your machine is <strong>switched off when you
   install it</strong>, and stays off until you turn it on yourself. If you turn one off again,
-  what it had collected is deleted. Something reaches us in three cases, and you start all
-  three: when you write a suggestion or a bug report and press send; if you turn on the
+  what it had collected is deleted. Something reaches us in four cases, and you start all
+  four: when you write a suggestion or a bug report and press send; if you turn on the
   <strong>shared tips database</strong>, the thumb you give a tip and the game wikis you add or
-  dismiss; and if you turn on
-  <strong>usage statistics</strong>, which features you used. The last two are off by default,
-  carry no identifier of yours, and are explained below.</p>
+  dismiss; if you turn on <strong>usage statistics</strong>, which features you used; and if you
+  turn on the <strong>profile to improve Goblin Helper</strong>, a profile of how you use the app.
+  The last three are off by default. The first two carry no identifier of yours; the profile
+  carries a random number only so that you can delete it, which you do with one button.
+  <strong>We do not sell or give your information to anyone.</strong> Everything is explained
+  below.</p>
 </div>
 
 <h2>Who we are</h2>
@@ -111,7 +114,7 @@ in the app under <em>Profile</em> or <em>Goblin Library → How it learns</em>, 
 them ships turned off.</p>
 
 <table>
-  <caption>The ten switches, what each one allows and where it is</caption>
+  <caption>The eleven switches, what each one allows and where it is</caption>
   <thead>
     <tr><th>Switch</th><th>What it allows</th><th>Where</th><th>Default</th></tr>
   </thead>
@@ -122,6 +125,7 @@ them ships turned off.</p>
     <tr><td>Browser history</td><td>Reading browsing categories from your browser history</td><td>Profile</td><td class="estado">Off</td></tr>
     <tr><td>Weather for your city</td><td>Looking up the forecast for the city you set (sends a request out)</td><td>Profile</td><td class="estado">Off</td></tr>
     <tr><td>Anonymous usage statistics</td><td>Sending a weekly summary of which features were used (explained below)</td><td>Profile</td><td class="estado">Off</td></tr>
+    <tr><td>Profile to improve Goblin Helper</td><td>Sending a weekly profile of how the app is used, with a random number for this installation so it can be deleted (explained below)</td><td>Profile</td><td class="estado">Off</td></tr>
     <tr><td>Tips written by the AI</td><td>Asking your AI provider for tips (sends a request out; with Ollama nothing leaves)</td><td>Goblin Library → How it learns</td><td class="estado">Off</td></tr>
     <tr><td>Look things up on wikis</td><td>Searching Wikipedia, and the game wikis you add, for the topic you type when building a shelf (sends a request out)</td><td>Goblin Library → How it learns</td><td class="estado">Off</td></tr>
     <tr><td>Documents with the internet AI</td><td>With an AI provider on the internet, sending it the paragraphs of your PDFs in “My documents” that are needed to write a tip or to answer in the chat (explained below)</td><td>Goblin Library → How it learns</td><td class="estado">Off</td></tr>
@@ -141,18 +145,25 @@ the internet.</strong> It is also off by default. See <a href="#ia">The AI assis
 </div>
 
 <h2>Where your information lives</h2>
-<p>Everything Goblin Helper stores about you is a file on your own computer, under:</p>
-<p><code>%LOCALAPPDATA%\GoblinHelper</code></p>
-<p>That includes your profile, your settings, your reminders, your saved passwords, your game
-scores, the tips you have been shown and the history of your hardware readings. None of it is
-copied anywhere else. There is no account to create and nothing to log into, so there is no
+<p>Everything Goblin Helper stores about you is on your own computer, split across three
+folders:</p>
+<ul>
+  <li><code>%LOCALAPPDATA%\GoblinHelper</code>: most of it. Your profile, your settings, your
+  reminders, your saved passwords, your game scores, the tips you have been shown, your library
+  and your hardware readings.</li>
+  <li><code>%USERPROFILE%\.goblin_helper</code>: the app's activity log, usage statistics,
+  keyboard shortcuts, the monthly history of hardware readings and when each hidden surprise last appeared.</li>
+  <li><code>%APPDATA%\GoblinHelper</code>: your level and experience.</li>
+</ul>
+<p>None of it is copied anywhere else. There is no account to create and nothing to log into, so there is no
 copy of your data waiting on a server somewhere: we run no service that stores it.</p>
-<p>We operate two servers of our own, and <strong>neither has anywhere to record who you
-are</strong>: the relay that carries a suggestion or a bug report to us when you send one, and
-only ever carries what you wrote yourself — see
+<p>We operate two servers of our own, and <strong>neither stores your name, your email or your
+IP address</strong>: the relay that carries a suggestion or a bug report to us when you send
+one, and only ever carries what you wrote yourself — see
 <a href="#sugerencias">Suggestions and bug reports</a> — and the one behind the shared tips
-database and usage statistics, which receives nothing until you turn one of those two on. Both
-are explained below.</p>
+database, usage statistics and the profile to improve Goblin Helper, which receives nothing
+until you turn one of those three on. The only thing that server keeps with an installation
+number is the profile, and only if you turned it on. Both are explained below.</p>
 
 <h3>Your passwords</h3>
 <p>The built-in password manager encrypts its vault on your machine before writing it to disk.
@@ -205,6 +216,10 @@ made. This is the complete list, and what each entry is for.</p>
   <dd>goblin-tips.goblinhelpercompany.workers.dev</dd>
 
   <dt>Anonymous usage statistics — only if you turn them on, and they ship turned off</dt>
+  <dd>goblin-tips.goblinhelpercompany.workers.dev</dd>
+
+  <dt>Profile to improve Goblin Helper — only if you turn it on, and it ships turned off; and to
+      delete it when you ask</dt>
   <dd>goblin-tips.goblinhelpercompany.workers.dev</dd>
 </dl>
 
@@ -269,6 +284,47 @@ made. This is the complete list, and what each entry is for.</p>
   other or to you.</p>
 </div>
 
+<div class="nota" id="perfil">
+  <p><strong>About the profile to improve Goblin Helper.</strong> It ships <strong>turned
+  off</strong> and is a separate permission, in <em>Profile</em>. While it is off, none of this
+  happens. Before turning it on, the <em>“See what is sent”</em> button shows exactly what would
+  go out, field by field, with your data for that day.</p>
+  <p>If you turn it on, once a week <strong>one profile</strong> is sent to our server with this
+  and nothing else: the app version, the language with its variant (for example “es_AR”) and
+  the operating system (for example “windows-11”); your computer <strong>in ranges</strong> —
+  the processor family, a memory bracket such as “16 to 31 GB”, the graphics card brand, and
+  your screen in width and height ranges with the Windows scaling —; whether you use a local or
+  an internet AI, and which provider (never your key or the model); which switches you have on;
+  which features of the app you use and how much, in three brackets (“a little”, “sometimes”,
+  “a lot”; never the exact number); the Library topics you are interested in and the ones you are
+  not (shelves turned off or vetoed), only if they are shelves that come with the app; the tip
+  categories you gave more thumbs down than up; and the games you play, only if they are in the
+  app's wiki catalogue. It serves one purpose: improving Goblin Helper.</p>
+  <p><strong>What is never sent:</strong> your name, your email, your browser history — even if
+  you allowed the app to read it, that history never leaves your computer —, your window titles,
+  the names of your programs or files, your documents, your notes or anything you have typed.
+  An interest you typed by hand is not sent either. The server accepts only that closed list in
+  that shape: if anything else arrived, it rejects the whole profile.</p>
+  <p><strong>The installation number.</strong> The profile carries a random number that the app
+  draws the first time you turn it on; it does not come from anything on your computer. It
+  exists so that you can delete the profile, and you can see it in <em>Profile</em>, under the
+  switch. Each weekly profile replaces the previous one: the server keeps one profile per
+  installation, not a history.</p>
+  <p><strong>Deleting it.</strong> <em>“Delete my data from the server”</em> deletes it at once,
+  together with everything the server holds under that number (today, only the profile: the
+  app sends no comments or anything else with that number). Turning the switch off deletes it
+  too; if there is no connection at that moment, the app keeps asking until the server confirms.
+  Anything that goes <strong>12 months</strong> without being updated is deleted automatically.
+  Approved tips in the shared database are not deleted, because they contain nothing of yours,
+  and votes already added up are not either, because they carry no number and cannot be told
+  apart from the rest.</p>
+  <p><strong>Where it is stored.</strong> In a database run by Cloudflare, Inc., the provider
+  that hosts our server, in the United States (eastern North America region). Cloudflare stores
+  it on our behalf, as our server provider. This database has been submitted
+  for registration in Argentina's National Registry of Personal Databases (Agencia de Acceso a
+  la Información Pública).</p>
+</div>
+
 <h2 id="ia">The AI assistant</h2>
 <p>The AI features are optional and are not configured out of the box. You can use them in one
 of two ways:</p>
@@ -311,8 +367,10 @@ improve the app, and we do not use it for anything else.</p>
 
 <h2>Children</h2>
 <p>Goblin Helper is not directed at children under 13, and we do not knowingly collect anything
-from them. Since the app does not create accounts and does not collect personal information on
-any server, there is nothing for us to hold.</p>
+from them. The app does not create accounts. The only thing that can reach our server with a
+number is the profile to improve Goblin Helper: it carries no name or contact details, ships
+turned off and has to be turned on by hand. If a child turned it on, a parent or guardian can
+turn it off, press “Delete my data from the server”, or write to us.</p>
 
 <h2>Your choices, and how to exercise them</h2>
 <p>Because everything lives on your computer, you are in control of it directly:</p>
@@ -321,9 +379,28 @@ any server, there is nothing for us to hold.</p>
   learns</em> show every switch and its current state.</li>
   <li><strong>Withdraw a permission:</strong> turn the switch off. What that source collected is
   deleted at that moment.</li>
-  <li><strong>Export your data:</strong> the app can write out what it holds about you.</li>
-  <li><strong>Delete everything:</strong> uninstall the app and delete the folder
-  <code>%LOCALAPPDATA%\GoblinHelper</code>. Nothing survives it, anywhere.</li>
+  <li><strong>Export your data:</strong> in <em>More → Cache → Export data</em>, the app builds a
+  .zip file with everything it keeps about you on your computer, plus a summary to read. What the
+  app stores encrypted comes out decrypted so you can read it. It does not include your saved
+  passwords or the AI key.</li>
+  <li><strong>Delete your data from our server:</strong> in <em>Profile</em>, <em>“Delete my data
+  from the server”</em> deletes at once everything the server holds under your installation
+  number, which today is only the profile.</li>
+  <li><strong>Delete everything:</strong> in <em>More → Cache → My data</em>, “Delete everything
+  learned” deletes from your computer everything the app learned and, if you ever turned the
+  profile on, also asks our server to delete your installation's data. The same screen lets you
+  delete by category or file by file. Your settings, passwords and AI key are not touched by
+  that button: to leave nothing behind, uninstall the app and delete the folders
+  <code>%LOCALAPPDATA%\GoblinHelper</code>, <code>%USERPROFILE%\.goblin_helper</code> and
+  <code>%APPDATA%\GoblinHelper</code>. (If you uninstall without using those buttons, or there
+  was no internet at that moment, what was left on the server is deleted automatically after
+  12 months.)</li>
+  <li><strong>Ask by email:</strong> you can also ask us to show, correct or delete your
+  installation's data by writing to
+  <a href="mailto:goblinhelpercompany@gmail.com">goblinhelpercompany@gmail.com</a> with the
+  installation number the app shows. We will not ask for an ID document: the database does not
+  have your name. We answer within the time limits of Argentina's Law 25,326: 10 calendar days
+  to show your data and 5 business days to correct or delete it.</li>
 </ul>
 <p>If you have a question about any of this, write to us and we will answer.</p>
 
@@ -335,6 +412,7 @@ page.</p>
 <footer>
   <p>© 2026 Hallmelyn. Goblin Helper.<br>
   Contact: <a href="mailto:goblinhelpercompany@gmail.com">goblinhelpercompany@gmail.com</a></p>
+  <p><a href="contrato.html">Licence Agreement</a></p>
 </footer>
 
 </div>

@@ -80,18 +80,22 @@
   <nav class="idiomas"><a href="index.html">English</a> · <span aria-current="page">Español</span></nav>
   <p class="producto">Goblin Helper</p>
   <h1>Política de privacidad</h1>
-  <p class="fecha">Última actualización: 29 de noviembre de 2026</p>
+  <p class="fecha">Última actualización: 1 de diciembre de 2026</p>
 </header>
 
 <div class="nota fuerte">
   <p><strong>La versión corta.</strong> Goblin Helper funciona en tu computadora. No hay cuenta,
   no hay registro y no nos llega nada tuyo por detrás. Todo lo que podría
   leer algo de tu máquina viene <strong>apagado de fábrica</strong> y se queda apagado hasta que
-  vos lo prendas. Y si lo volvés a apagar, lo que había juntado se borra. Nos llega algo en tres
-  casos, y los tres los empezás vos: cuando escribís una sugerencia o un reporte de error y
-  apretás enviar; si prendés la <strong>base de tips compartida</strong>, el pulgar que le ponés
-  a un tip y las wikis de juegos que agregás o descartás; y si prendés las <strong>estadísticas de uso</strong>, qué funciones usaste. Los dos
-  últimos vienen apagados, no llevan ningún identificador tuyo y están explicados más abajo.</p>
+  vos lo prendas. Y si lo volvés a apagar, lo que había juntado se borra. Nos llega algo en
+  cuatro casos, y los cuatro los empezás vos: cuando escribís una sugerencia o un reporte de
+  error y apretás enviar; si prendés la <strong>base de tips compartida</strong>, el pulgar que le
+  ponés a un tip y las wikis de juegos que agregás o descartás; si prendés las
+  <strong>estadísticas de uso</strong>, qué funciones usaste; y si prendés el <strong>perfil para
+  mejorar Goblin Helper</strong>, un perfil de cómo usás la app. Los tres últimos vienen apagados.
+  Los dos primeros no llevan ningún identificador tuyo; el perfil lleva un número al azar sólo
+  para que lo puedas borrar, y lo borrás con un botón. <strong>No vendemos ni damos tu
+  información a nadie.</strong> Todo está explicado más abajo.</p>
 </div>
 
 <h2>Quiénes somos</h2>
@@ -108,7 +112,7 @@ defecto.</strong> Cada fuente de información es un interruptor aparte, que est�
 <em>Perfil</em> o en <em>Biblioteca Goblin → Cómo aprende</em>, y todos vienen apagados.</p>
 
 <table>
-  <caption>Los diez interruptores, qué permite cada uno y dónde está</caption>
+  <caption>Los once interruptores, qué permite cada uno y dónde está</caption>
   <thead>
     <tr><th>Interruptor</th><th>Qué permite</th><th>Dónde está</th><th>De fábrica</th></tr>
   </thead>
@@ -119,6 +123,7 @@ defecto.</strong> Cada fuente de información es un interruptor aparte, que est�
     <tr><td>Historial del navegador</td><td>Leer categorías de navegación de tu historial</td><td>Perfil</td><td class="estado">Apagado</td></tr>
     <tr><td>Clima de tu ciudad</td><td>Consultar el pronóstico de la ciudad que configures (manda un pedido afuera)</td><td>Perfil</td><td class="estado">Apagado</td></tr>
     <tr><td>Estadísticas de uso anónimas</td><td>Mandar una vez por semana un resumen de qué funciones se usaron (explicado más abajo)</td><td>Perfil</td><td class="estado">Apagado</td></tr>
+    <tr><td>Perfil para mejorar Goblin Helper</td><td>Mandar una vez por semana un perfil de cómo se usa la app, con un número al azar de esta instalación para poder borrarlo (explicado más abajo)</td><td>Perfil</td><td class="estado">Apagado</td></tr>
     <tr><td>Tips escritos por la IA</td><td>Pedirle tips a tu proveedor de IA (manda un pedido afuera; con Ollama no sale nada)</td><td>Biblioteca Goblin → Cómo aprende</td><td class="estado">Apagado</td></tr>
     <tr><td>Consultar wikis</td><td>Buscar en Wikipedia, y en las wikis de juegos que agregues, el tema que escribís al armar un estante (manda un pedido afuera)</td><td>Biblioteca Goblin → Cómo aprende</td><td class="estado">Apagado</td></tr>
     <tr><td>Documentos con la IA de internet</td><td>Con un proveedor de IA de internet, mandarle los párrafos de tus PDF de «Mis documentos» que hacen falta para escribir un tip o contestar en el chat (explicado más abajo)</td><td>Biblioteca Goblin → Cómo aprende</td><td class="estado">Apagado</td></tr>
@@ -138,18 +143,25 @@ apagado. Está explicado en <a href="#ia">El asistente de IA</a>.</p>
 </div>
 
 <h2>Dónde vive tu información</h2>
-<p>Todo lo que Goblin Helper guarda sobre vos es un archivo en tu propia computadora, en:</p>
-<p><code>%LOCALAPPDATA%\GoblinHelper</code></p>
-<p>Ahí están tu perfil, tus ajustes, tus recordatorios, tus contraseñas guardadas, tus récords de
-los juegos, los tips que te mostró y el historial de las mediciones de tu equipo. Nada de eso se
-copia a ningún otro lado. No hay cuenta que crear ni sesión que iniciar, así que no hay una copia
+<p>Todo lo que Goblin Helper guarda sobre vos está en tu propia computadora, repartido en tres
+carpetas:</p>
+<ul>
+  <li><code>%LOCALAPPDATA%\GoblinHelper</code>: la mayor parte. Tu perfil, tus ajustes, tus
+  recordatorios, tus contraseñas guardadas, tus récords de los juegos, los tips que te mostró,
+  tu biblioteca y las mediciones de tu equipo.</li>
+  <li><code>%USERPROFILE%\.goblin_helper</code>: el registro de actividad de la app, las
+  estadísticas de uso, los atajos de teclado, el historial mensual de las mediciones y cuándo apareció cada sorpresa escondida.</li>
+  <li><code>%APPDATA%\GoblinHelper</code>: tu nivel y tu experiencia.</li>
+</ul>
+<p>Nada de eso se copia a ningún otro lado. No hay cuenta que crear ni sesión que iniciar, así que no hay una copia
 de tus datos esperando en ningún servidor: no tenemos ningún servicio que los guarde.</p>
-<p>Servidores propios operamos dos, y <strong>ninguno de los dos tiene dónde anotar quién sos</strong>:
-el que lleva una sugerencia o un reporte de error hasta nosotros cuando lo mandás, y sólo lleva
-lo que vos escribiste — está explicado en
-<a href="#sugerencias">Sugerencias y reportes de error</a> —, y el de la base de tips compartida
-y las estadísticas de uso, que no recibe nada hasta que prendas una de esas dos cosas. Los dos
-están explicados más abajo.</p>
+<p>Servidores propios operamos dos, y <strong>ninguno guarda tu nombre, tu correo ni tu dirección
+IP</strong>: el que lleva una sugerencia o un reporte de error hasta nosotros cuando lo mandás, y
+sólo lleva lo que vos escribiste — está explicado en
+<a href="#sugerencias">Sugerencias y reportes de error</a> —, y el de la base de tips compartida,
+las estadísticas de uso y el perfil para mejorar Goblin Helper, que no recibe nada hasta que
+prendas una de esas tres cosas. Lo único que ese servidor guarda con un número de instalación es
+el perfil, y sólo si lo prendiste. Los dos están explicados más abajo.</p>
 
 <h3>Tus contraseñas</h3>
 <p>El gestor de contraseñas cifra su bóveda en tu máquina antes de escribirla al disco. Esa
@@ -202,6 +214,10 @@ rechaza antes de hacer el pedido. Ésta es la lista completa, y para qué es cad
   <dd>goblin-tips.goblinhelpercompany.workers.dev</dd>
 
   <dt>Estadísticas de uso anónimas — sólo si las prendés, y vienen apagadas</dt>
+  <dd>goblin-tips.goblinhelpercompany.workers.dev</dd>
+
+  <dt>Perfil para mejorar Goblin Helper — sólo si lo prendés, y viene apagado; y para borrarlo
+      cuando lo pedís</dt>
   <dd>goblin-tips.goblinhelpercompany.workers.dev</dd>
 </dl>
 
@@ -267,6 +283,47 @@ rechaza antes de hacer el pedido. Ésta es la lista completa, y para qué es cad
   ata entre sí ni a vos.</p>
 </div>
 
+<div class="nota" id="perfil">
+  <p><strong>Sobre el perfil para mejorar Goblin Helper.</strong> Viene <strong>apagado</strong>
+  y es un permiso aparte, en <em>Perfil</em>. Mientras esté apagado, nada de esto pasa. Antes de
+  prenderlo, el botón <em>«Ver lo que se manda»</em> muestra exactamente qué saldría, campo por
+  campo, con tus datos de ese día.</p>
+  <p>Si lo prendés, una vez por semana se manda a nuestro servidor <strong>un perfil</strong>
+  con esto y nada más: la versión de la app, el idioma con su variante (por ejemplo, «es_AR») y
+  el sistema operativo (por ejemplo, «windows-11»); tu equipo <strong>en rangos</strong> —la
+  familia del procesador, un tramo de memoria como «16 a 31 GB», la marca de la placa de video,
+  y tu pantalla en rangos de ancho y alto con la escala de Windows—; si usás una IA local o de
+  internet, y de qué proveedor (nunca tu clave ni el modelo); qué interruptores tenés prendidos;
+  qué funciones de la app usás y cuánto, en tres tramos («poco», «a veces», «mucho»; nunca el
+  número exacto); los temas de la Biblioteca que te interesan y los que no (estantes apagados o
+  vetados), sólo si son estantes que la app trae; las categorías de consejos a las que les diste
+  más pulgares abajo que arriba; y los juegos que jugás, sólo si están en el catálogo de wikis
+  de la app. Sirve para una sola cosa: mejorar Goblin Helper.</p>
+  <p><strong>Lo que no se manda nunca:</strong> tu nombre, tu correo, tu historial del navegador
+  —aunque tengas prendido el permiso de leerlo, ese historial no sale de tu computadora—, los
+  títulos de tus ventanas, los nombres de tus programas o archivos, tus documentos, tus notas
+  ni nada que hayas escrito. Un interés que escribiste a mano tampoco sale. El servidor acepta
+  sólo esa lista cerrada y en esa forma: si llegara cualquier otra cosa, rechaza el perfil
+  entero.</p>
+  <p><strong>El número de instalación.</strong> El perfil va con un número al azar que la app
+  sortea la primera vez que lo prendés; no sale de nada de tu computadora. Existe para que lo
+  puedas borrar, y lo ves en <em>Perfil</em>, debajo del interruptor. Cada envío pisa al
+  anterior: el servidor guarda un solo perfil por instalación, no un historial.</p>
+  <p><strong>Borrarlo.</strong> <em>«Borrar lo mío del servidor»</em> lo borra en el momento,
+  con todo lo que el servidor tenga con ese número (hoy, sólo el perfil: la app no manda
+  comentarios ni ninguna otra cosa con ese número). Apagar el interruptor también
+  lo borra; si en ese momento no hay conexión, la app lo vuelve a pedir sola hasta que el
+  servidor lo confirma. Lo que pase <strong>12 meses</strong> sin actualizarse se borra solo.
+  Los consejos aprobados de la base compartida no se borran, porque no tienen nada tuyo, y los
+  votos ya sumados tampoco, porque no llevan ningún número y no se pueden separar de los
+  demás.</p>
+  <p><strong>Dónde se guarda.</strong> En una base de datos de Cloudflare, Inc., el proveedor que
+  nos presta el servidor, en Estados Unidos (región este de Norteamérica). Cloudflare la guarda
+  por nosotros, como proveedor del servidor. Esta base está presentada para su inscripción en
+  el Registro Nacional de Bases de Datos Personales de la Agencia de Acceso a la Información
+  Pública (Argentina).</p>
+</div>
+
 <h2 id="ia">El asistente de IA</h2>
 <p>Las funciones de IA son opcionales y no vienen configuradas. Las podés usar de dos
 maneras:</p>
@@ -309,8 +366,10 @@ mejorar la app, y no lo usamos para ninguna otra cosa.</p>
 
 <h2>Menores</h2>
 <p>Goblin Helper no está dirigido a menores de 13 años y no recolectamos nada de ellos a
-sabiendas. Como la app no crea cuentas ni junta información personal en ningún servidor, no hay
-nada que podamos tener.</p>
+sabiendas. La app no crea cuentas. Lo único que puede llegar a nuestro servidor con un número es
+el perfil para mejorar Goblin Helper: no lleva nombre ni forma de contacto, viene apagado y se
+prende a mano. Si un menor lo prendió, su madre, padre o tutor puede apagarlo o apretar
+«Borrar lo mío del servidor», o escribirnos.</p>
 
 <h2>Tus opciones, y cómo ejercerlas</h2>
 <p>Como todo vive en tu computadora, el control lo tenés vos directamente:</p>
@@ -319,10 +378,27 @@ nada que podamos tener.</p>
   aprende</em> muestran cada interruptor y cómo está.</li>
   <li><strong>Retirar un permiso:</strong> apagá el interruptor. Lo que esa fuente juntó se borra
   en ese momento.</li>
-  <li><strong>Exportar tus datos:</strong> la app puede escribirte todo lo que tiene sobre
-  vos.</li>
-  <li><strong>Borrar todo:</strong> desinstalá la app y borrá la carpeta
-  <code>%LOCALAPPDATA%\GoblinHelper</code>. No sobrevive nada, en ningún lado.</li>
+  <li><strong>Exportar tus datos:</strong> en <em>Más → Caché → Exportar datos</em>, la app arma
+  un archivo .zip con todo lo que guarda sobre vos en tu computadora, con un resumen para leer.
+  Lo que la app guarda cifrado sale descifrado, para que puedas leerlo. No incluye tus
+  contraseñas guardadas ni la clave de la IA.</li>
+  <li><strong>Borrar lo tuyo de nuestro servidor:</strong> en <em>Perfil</em>, <em>«Borrar lo mío
+  del servidor»</em> borra en el momento todo lo que el servidor tenga con el número de tu
+  instalación, que hoy es sólo el perfil.</li>
+  <li><strong>Borrar todo:</strong> en <em>Más → Caché → Mis datos</em>, «Borrar todo lo
+  aprendido» borra de tu computadora todo lo que la app aprendió y, si alguna vez prendiste el
+  perfil, le pide también a nuestro servidor que borre lo de tu instalación. Ahí mismo podés
+  borrar por categoría o archivo por archivo. Tus ajustes, tus contraseñas y la clave de la IA
+  no se tocan con ese botón: para no dejar nada, desinstalá la app y borrá las carpetas
+  <code>%LOCALAPPDATA%\GoblinHelper</code>, <code>%USERPROFILE%\.goblin_helper</code> y
+  <code>%APPDATA%\GoblinHelper</code>. (Si desinstalás sin pasar por esos botones, o si en ese
+  momento no había internet, lo que quedó en el servidor se borra solo a los 12 meses.)</li>
+  <li><strong>Pedirlo por correo:</strong> también podés pedirnos ver, corregir o borrar lo de tu
+  instalación escribiendo a
+  <a href="mailto:goblinhelpercompany@gmail.com">goblinhelpercompany@gmail.com</a> con el número
+  de instalación que muestra la app. No te vamos a pedir documento: la base no tiene tu nombre.
+  Te contestamos dentro de los plazos de la Ley 25.326: 10 días corridos para ver tus datos y
+  5 días hábiles para corregirlos o borrarlos.</li>
 </ul>
 <p>Si tenés una duda sobre cualquiera de estas cosas, escribinos y te contestamos.</p>
 
@@ -334,6 +410,7 @@ página de la tienda.</p>
 <footer>
   <p>© 2026 Hallmelyn. Goblin Helper.<br>
   Contacto: <a href="mailto:goblinhelpercompany@gmail.com">goblinhelpercompany@gmail.com</a></p>
+  <p><a href="contrato_es.html">Contrato de licencia</a></p>
 </footer>
 
 </div>

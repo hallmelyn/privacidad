@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>许可协议 — Goblin Helper</title>
+<style>
+  :root{
+    --fondo:#0d0d0d; --superficie:#111113; --elevada:#17171c;
+    --linea:#1f1f26; --linea-fuerte:#2a2a2a;
+    --titulo:#ffffff; --cuerpo:#d7d9de; --secundario:#9ca3af; --apagado:#6b7280;
+    --accion:#fbbf24; --bien:#22c55e; --mal:#ef4444;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--fondo); color:var(--cuerpo);
+    font:16px/1.65 "Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  }
+  .envoltura{max-width:760px; margin:0 auto; padding:0 16px 72px}
+  header{border-bottom:1px solid var(--linea); margin-bottom:40px; padding:48px 0 28px}
+  .idiomas{font-size:13px; color:var(--apagado); margin-bottom:22px}
+  .idiomas a{color:var(--accion); text-decoration:none; border-bottom:1px solid transparent}
+  .idiomas a:hover{border-bottom-color:var(--accion)}
+  .idiomas span[aria-current]{color:var(--cuerpo)}
+  h1{font-size:30px; line-height:1.25; margin:0 0 10px; color:var(--titulo); font-weight:600;
+     letter-spacing:-.01em}
+  .producto{font-size:14px; color:var(--accion); letter-spacing:.09em;
+            text-transform:uppercase; font-weight:700; margin:0 0 14px}
+  .fecha{font-size:13px; color:var(--apagado); margin:0}
+  h2{font-size:21px; color:var(--titulo); font-weight:600; margin:48px 0 14px;
+     letter-spacing:-.005em}
+  h3{font-size:16px; color:var(--titulo); font-weight:600; margin:28px 0 8px}
+  p{margin:0 0 15px}
+  a{color:var(--accion)}
+  strong{color:var(--titulo); font-weight:600}
+  code{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace; font-size:.88em;
+       background:var(--elevada); border:1px solid var(--linea); border-radius:4px;
+       padding:1px 5px; color:var(--cuerpo)}
+  ul{margin:0 0 15px; padding-left:22px}
+  li{margin:0 0 7px}
+
+  /* El recuadro con la esquina cortada: la misma forma que usa la app. */
+  .nota{
+    background:rgba(251,191,36,.07); border-radius:10px;
+    padding:16px 18px 17px 22px; margin:22px 0;
+    clip-path:polygon(15px 0, 100% 0, 100% 100%, 0 100%, 0 15px);
+  }
+  .nota p:last-child{margin-bottom:0}
+  .nota.fuerte{background:rgba(251,191,36,.11)}
+
+  table{width:100%; border-collapse:collapse; margin:20px 0; font-size:15px}
+  caption{text-align:left; font-size:13px; color:var(--apagado); padding-bottom:10px}
+  th,td{text-align:left; padding:11px 12px; border-bottom:1px solid var(--linea)}
+  th{color:var(--secundario); font-weight:600; font-size:13px;
+     text-transform:uppercase; letter-spacing:.06em}
+  tbody tr:last-child td{border-bottom:none}
+  td.estado{color:var(--bien); white-space:nowrap; font-weight:600}
+
+  .hosts{margin:20px 0}
+  .hosts dt{color:var(--titulo); font-weight:600; font-size:15px; margin:18px 0 4px}
+  .hosts dd{margin:0 0 4px; font-size:14px; color:var(--secundario);
+            font-family:ui-monospace,"Cascadia Mono",Consolas,monospace; word-break:normal; overflow-wrap:anywhere}
+
+  footer{margin-top:56px; padding-top:26px; border-top:1px solid var(--linea);
+         font-size:13px; color:var(--apagado)}
+  footer a{color:var(--secundario)}
+  @media (max-width:560px){
+    h1{font-size:25px} h2{font-size:19px} body{font-size:15px}
+    header{padding-top:34px}
+    th,td{padding:9px 8px; font-size:14px}
+  }
+</style>
+</head>
+<body>
+<div class="envoltura">
+<header>
+  <nav class="idiomas"><a href="contrato_es.html">Español</a> · <a href="contrato.html">English</a> · <a href="contrato_pt.html">Português</a> · <a href="contrato_fr.html">Français</a> · <span aria-current="page">中文</span> · <a href="contrato_ja.html">日本語</a> · <a href="contrato_ru.html">Русский</a> · <a href="contrato_hi.html">हिन्दी</a></nav>
+  <p class="producto">Goblin Helper</p>
+  <h1>许可协议</h1>
+  <p class="fecha">版本 1.0 · 2026 年 11 月 30 日</p>
+</header>
+<p>本协议用通俗语言说明你可以用 Goblin Helper 做什么，以及我们做什么。应用如何处理信息，详见<strong>隐私政策</strong>（<a href="https://hallmelyn.github.io/privacidad/">https://hallmelyn.github.io/privacidad/</a>），它是本协议的一部分。</p>
+<h2>1. 我们是谁，如何接受</h2>
+<p>Goblin Helper 由阿根廷的 Hallmelyn（«我们»）制作。安装或使用它的人是«用户»。安装、打开或使用本程序即表示接受本协议。不同意的人不应使用，并可按照 Steam 规则（§5）申请退款。</p>
+<h2>2. Goblin Helper 是什么</h2>
+<p>一个桌面伙伴：一个在屏幕上走动、帮助处理电脑任务的角色。它显示带来源的提示和数据，阅读用户的文档，使用用户选择的人工智能对话，制作 PDF，并带来游戏和工具。</p>
+<h2>3. 许可</h2>
+<p>购买 Goblin Helper 获得<strong>个人、非独占、不可转让的许可</strong>，在遵守本协议的前提下，可在用户自己的电脑上安装和使用。程序本身不出售，出售的是使用它的权利。</p>
+<h2>4. 不得做的事</h2>
+<ul>
+<li>在 Steam 允许范围之外复制、转售、出租、出借或分享本程序。</li>
+<li>拆解或修改以去除保护、许可声明或署名，法律允许的除外，即使本协议另有规定。</li>
+<li>利用共享库发送违法、冒犯性内容、广告或他人的个人数据，或故意操纵投票。</li>
+<li>使用本程序伤害他人或其设备。</li>
+</ul>
+<h2>5. Steam：购买、付款和退款</h2>
+<p>购买、付款、下载、账户和退款适用 <strong>Steam 订户协议</strong>及 Valve 的退款规则。如对购买有争议，以这些规则为准。本协议处理程序做什么以及向我们的服务器发送什么。</p>
+<h2>6. 程序内购买和广告</h2>
+<p>Goblin Helper <strong>没有程序内购买、订阅或广告</strong>。如将来改变，会提前通知并更新本协议。</p>
+<h2>7. 用户信息：我们不出售</h2>
+<ul>
+<li><strong>几乎所有内容都在用户电脑上。</strong> 地精学到的东西（偏好、使用的程序、文档、提示历史）都保存在其电脑上。</li>
+<li><strong>未经许可什么都不外发。</strong> 所有会查看电脑内容或向外发送的功能<strong>出厂时关闭</strong>，并逐项开启。隐私政策说明每个开关做什么、发送什么、发往哪里。</li>
+<li><strong>到达我们服务器的内容只用于让 Goblin Helper 运行和改进</strong>：整理和批准共享库中的提示、了解使用了哪些功能、修复错误。</li>
+<li><strong>我们不出售、不出租，也不向广告商或任何人提供用户信息。</strong> 如将来改变，会先更新隐私政策、在程序中通知并重新征求许可。</li>
+<li><strong>浏览历史永远不离开电脑</strong>，即使开启了读取权限。</li>
+<li><strong>一切都可以删除</strong>：电脑上的数据用删除按钮，服务器上该用户的数据用相应按钮。已批准的提示不会删除，因为它们不含任何人的信息。</li>
+</ul>
+<h2>8. 他人内容及其许可</h2>
+<p>许多提示来自维基百科和游戏 wiki（Fandom、wiki.gg 及公开列表中的其他来源）。这些内容属于其作者，按其自由许可使用（例如知识共享署名-相同方式共享）。每条提示都注明来源，该署名不得删除。</p>
+<p>游戏和程序的名称及商标属于其所有者；提及它们不表示任何关系或赞助。部分图标来自第三方（例如 Freepik），并带有其署名。</p>
+<h2>9. 地精说的可能是错的</h2>
+<p>提示、数据和聊天回答由人工智能根据来源生成。有过滤器检查所说内容是否在来源中，但<strong>它们可能出错</strong>。</p>
+<ul>
+<li>地精说的任何内容都不是医疗、法律、财务或专业建议。</li>
+<li>在健康话题上，地精只提供信息并链接来源，不给指示。</li>
+<li>在做重要决定前，请在来源中或向懂行的人核实。</li>
+<li>«这是假的»按钮用于报告错误。</li>
+</ul>
+<h2>10. 每个人自己的人工智能</h2>
+<p>Goblin Helper 不附带人工智能密钥。每个人选择在自己电脑上运行的模型（如 Ollama），或使用自己的账户和密钥的互联网提供商。该提供商有自己的条款、隐私政策，有时还有费用。该关系是用户与该提供商之间的，我们不参与。密钥只保存在用户电脑上。</p>
+<h2>11. 每个人的文档</h2>
+<p>用户添加的 PDF 仍归其所有。它们在用户电脑上读取，文件不会被复制或上传。用户有责任拥有使用所添加内容的权利。地精根据个人文档写的内容不会进入共享库。</p>
+<h2>12. 未成年人</h2>
+<p>Goblin Helper 面向一般公众，不面向 13 岁以下儿童，我们不会有意收集其信息。未成年人应在父母或监护人的允许和陪同下使用，由他们决定开启哪些权限。</p>
+<p>地精不提供色情、暴力或其他敏感内容，并为此设有过滤器。过滤器大大降低风险，但没有过滤器是完美的。</p>
+<h2>13. 敏感话题</h2>
+<p>有些时事敏感话题，除非用户明确要求并将其添加为兴趣，否则地精不提供。</p>
+<h2>14. 更新和本协议的变更</h2>
+<p>程序会更新以修复错误、增加或改变功能。如本协议变更，程序会在变更生效前通知，并说明日期和变更内容。通知后继续使用即接受变更；不同意的人可以停止使用并删除数据。</p>
+<p>如向我们的服务器发送的内容发生变化，还需要用户重新开启相应开关。</p>
+<h2>15. 程序的所有权</h2>
+<p>程序、地精角色、其图画、声音、文本和设计归我们或经其许可使用的人所有，§8 的第三方内容除外。§3 的许可不转让这些权利。</p>
+<h2>16. 保证</h2>
+<p>我们尽力让 Goblin Helper 正常运行，但按«现状»提供。我们不能保证没有错误、能在所有电脑上运行，或在线服务（共享库、wiki、AI 提供商）始终可用。这不取消各国消费者保护法赋予购买者的权利。</p>
+<h2>17. 责任</h2>
+<p>在法律允许的范围内，我们不对以下原因造成的间接损害或损失负责：</p>
+<ul>
+<li>使用或无法使用本程序；</li>
+<li>未核实提示就据此作出的决定；</li>
+<li>他人的服务（Steam、AI 提供商、wiki）。</li>
+</ul>
+<p>本协议不限制法律不允许限制的责任，也不取消消费者法承认的权利：在阿根廷，第 24.240 号消费者保护法规定，削减这些权利的条款视为未写。</p>
+<h2>18. 许可终止</h2>
+<p>用户可以随时停止使用 Goblin Helper：卸载它，并如愿删除数据。如有人违反本协议，特别是 §4，许可终止。在这种情况下，或如有人滥用共享库，我们可以停止接受其提交。</p>
+<h2>19. 适用法律</h2>
+<p>本协议受阿根廷共和国法律管辖。这不取消用户所在国消费者法给予的保护，只要这些法律不能通过合同排除。</p>
+<h2>20. 联系</h2>
+<p>有关本协议或数据的任何问题：goblinhelpercompany@gmail.com。</p>
+<footer>
+  <p>© 2026 Hallmelyn. Goblin Helper.<br>
+  <a href="index.html">返回隐私政策</a> ·
+  <a href="mailto:goblinhelpercompany@gmail.com">goblinhelpercompany@gmail.com</a></p>
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contrato de licença — Goblin Helper</title>
+<style>
+  :root{
+    --fondo:#0d0d0d; --superficie:#111113; --elevada:#17171c;
+    --linea:#1f1f26; --linea-fuerte:#2a2a2a;
+    --titulo:#ffffff; --cuerpo:#d7d9de; --secundario:#9ca3af; --apagado:#6b7280;
+    --accion:#fbbf24; --bien:#22c55e; --mal:#ef4444;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--fondo); color:var(--cuerpo);
+    font:16px/1.65 "Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  }
+  .envoltura{max-width:760px; margin:0 auto; padding:0 16px 72px}
+  header{border-bottom:1px solid var(--linea); margin-bottom:40px; padding:48px 0 28px}
+  .idiomas{font-size:13px; color:var(--apagado); margin-bottom:22px}
+  .idiomas a{color:var(--accion); text-decoration:none; border-bottom:1px solid transparent}
+  .idiomas a:hover{border-bottom-color:var(--accion)}
+  .idiomas span[aria-current]{color:var(--cuerpo)}
+  h1{font-size:30px; line-height:1.25; margin:0 0 10px; color:var(--titulo); font-weight:600;
+     letter-spacing:-.01em}
+  .producto{font-size:14px; color:var(--accion); letter-spacing:.09em;
+            text-transform:uppercase; font-weight:700; margin:0 0 14px}
+  .fecha{font-size:13px; color:var(--apagado); margin:0}
+  h2{font-size:21px; color:var(--titulo); font-weight:600; margin:48px 0 14px;
+     letter-spacing:-.005em}
+  h3{font-size:16px; color:var(--titulo); font-weight:600; margin:28px 0 8px}
+  p{margin:0 0 15px}
+  a{color:var(--accion)}
+  strong{color:var(--titulo); font-weight:600}
+  code{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace; font-size:.88em;
+       background:var(--elevada); border:1px solid var(--linea); border-radius:4px;
+       padding:1px 5px; color:var(--cuerpo)}
+  ul{margin:0 0 15px; padding-left:22px}
+  li{margin:0 0 7px}
+
+  /* El recuadro con la esquina cortada: la misma forma que usa la app. */
+  .nota{
+    background:rgba(251,191,36,.07); border-radius:10px;
+    padding:16px 18px 17px 22px; margin:22px 0;
+    clip-path:polygon(15px 0, 100% 0, 100% 100%, 0 100%, 0 15px);
+  }
+  .nota p:last-child{margin-bottom:0}
+  .nota.fuerte{background:rgba(251,191,36,.11)}
+
+  table{width:100%; border-collapse:collapse; margin:20px 0; font-size:15px}
+  caption{text-align:left; font-size:13px; color:var(--apagado); padding-bottom:10px}
+  th,td{text-align:left; padding:11px 12px; border-bottom:1px solid var(--linea)}
+  th{color:var(--secundario); font-weight:600; font-size:13px;
+     text-transform:uppercase; letter-spacing:.06em}
+  tbody tr:last-child td{border-bottom:none}
+  td.estado{color:var(--bien); white-space:nowrap; font-weight:600}
+
+  .hosts{margin:20px 0}
+  .hosts dt{color:var(--titulo); font-weight:600; font-size:15px; margin:18px 0 4px}
+  .hosts dd{margin:0 0 4px; font-size:14px; color:var(--secundario);
+            font-family:ui-monospace,"Cascadia Mono",Consolas,monospace; word-break:normal; overflow-wrap:anywhere}
+
+  footer{margin-top:56px; padding-top:26px; border-top:1px solid var(--linea);
+         font-size:13px; color:var(--apagado)}
+  footer a{color:var(--secundario)}
+  @media (max-width:560px){
+    h1{font-size:25px} h2{font-size:19px} body{font-size:15px}
+    header{padding-top:34px}
+    th,td{padding:9px 8px; font-size:14px}
+  }
+</style>
+</head>
+<body>
+<div class="envoltura">
+<header>
+  <nav class="idiomas"><a href="contrato_es.html">Español</a> · <a href="contrato.html">English</a> · <span aria-current="page">Português</span> · <a href="contrato_fr.html">Français</a> · <a href="contrato_zh.html">中文</a> · <a href="contrato_ja.html">日本語</a> · <a href="contrato_ru.html">Русский</a> · <a href="contrato_hi.html">हिन्दी</a></nav>
+  <p class="producto">Goblin Helper</p>
+  <h1>Contrato de licença</h1>
+  <p class="fecha">Versão 1.0 · 30 de novembro de 2026</p>
+</header>
+<p>Este contrato explica, em linguagem simples, o que se pode fazer com o Goblin Helper e o que fazemos nós. O que o aplicativo faz com as informações está explicado em detalhe na <strong>Política de privacidade</strong> (<a href="https://hallmelyn.github.io/privacidad/">https://hallmelyn.github.io/privacidad/</a>), que faz parte deste contrato.</p>
+<h2>1. Quem somos e como se aceita</h2>
+<p>O Goblin Helper é feito pela Hallmelyn, da Argentina («nós»). A pessoa que o instala ou usa é a «pessoa usuária». Instalar, abrir ou usar o programa significa aceitar este contrato. Quem não concordar não deve usá-lo e pode pedir reembolso pela Steam conforme as regras dela (§5).</p>
+<h2>2. O que é o Goblin Helper</h2>
+<p>Um companheiro de área de trabalho: um personagem que caminha pela tela e ajuda com tarefas do computador. Mostra dicas e dados com a fonte, lê documentos da pessoa, conversa usando a inteligência artificial que ela escolher, monta PDFs e traz jogos e ferramentas.</p>
+<h2>3. A licença</h2>
+<p>Comprar o Goblin Helper dá uma <strong>licença pessoal, não exclusiva e intransferível</strong> para instalá-lo e usá-lo nos computadores da própria pessoa, enquanto este contrato for cumprido. Não se vende o programa: vende-se o direito de usá-lo.</p>
+<h2>4. O que não se pode fazer</h2>
+<ul>
+<li>Copiar, revender, alugar, emprestar ou compartilhar o programa fora do que a Steam permite.</li>
+<li>Desmontá-lo ou modificá-lo para retirar proteção, avisos de licença ou atribuições, salvo o que a lei permitir mesmo que o contrato diga o contrário.</li>
+<li>Usar a base compartilhada para enviar conteúdo ilegal, ofensivo, publicidade ou dados pessoais de outras pessoas, nem para alterar votos de propósito.</li>
+<li>Usar o programa para prejudicar outras pessoas ou seus equipamentos.</li>
+</ul>
+<h2>5. Steam: compra, pagamento e reembolsos</h2>
+<p>A compra, o pagamento, o download, a conta e os reembolsos seguem o <strong>Contrato de Assinante da Steam</strong> e as regras de reembolso da Valve. Se houver diferença sobre a compra, valem essas regras. Este contrato trata do que o programa faz e do que é enviado aos nossos servidores.</p>
+<h2>6. Sem compras dentro do programa e sem publicidade</h2>
+<p>O Goblin Helper <strong>não tem compras dentro do programa, nem assinaturas, nem publicidade</strong>. Se isso mudar algum dia, será avisado antes e este contrato será atualizado.</p>
+<h2>7. As informações da pessoa: não as vendemos</h2>
+<ul>
+<li><strong>Quase tudo fica no computador da pessoa.</strong> O que o goblin aprende (gostos, programas usados, documentos, histórico de dicas) fica no PC.</li>
+<li><strong>Nada sai sem permissão.</strong> Tudo o que olha algo do computador ou envia algo para fora vem <strong>desligado de fábrica</strong>, e cada coisa é ligada separadamente. A Política de privacidade diz o que cada interruptor faz, o que envia e para onde.</li>
+<li><strong>O que chega aos nossos servidores é usado só para o Goblin Helper funcionar e melhorar</strong>: organizar e aprovar dicas da base compartilhada, saber quais funções são usadas e corrigir erros.</li>
+<li><strong>Não vendemos, não alugamos nem damos informações das pessoas usuárias a anunciantes ou a ninguém.</strong> Se isso mudar, primeiro se atualiza a Política de privacidade, se avisa no programa e se pede permissão de novo.</li>
+<li><strong>O histórico do navegador nunca sai do computador</strong>, mesmo que a permissão de leitura seja ligada.</li>
+<li><strong>Tudo pode ser apagado</strong>: o do PC, com o botão de apagar dados, e o da pessoa nos nossos servidores, com o botão correspondente. As dicas aprovadas não são apagadas porque não têm nada de ninguém.</li>
+</ul>
+<h2>8. Conteúdo de outros e suas licenças</h2>
+<p>Muitas dicas vêm da Wikipédia e de wikis de jogos (Fandom, wiki.gg e outras de uma lista publicada). Esse conteúdo é dos seus autores e é usado sob suas licenças livres (por exemplo, Creative Commons Atribuição-CompartilhaIgual). Cada dica diz de onde veio, e essa atribuição não pode ser retirada.</p>
+<p>Nomes e marcas de jogos e programas são dos seus donos; nomeá-los não implica relação nem patrocínio. Alguns ícones são de terceiros (por exemplo, Freepik) e levam sua atribuição.</p>
+<h2>9. O que o goblin diz pode estar errado</h2>
+<p>As dicas, os dados e as respostas do chat são montados por inteligência artificial a partir das fontes. Há filtros que verificam se o que foi dito está na fonte, mas <strong>podem errar</strong>.</p>
+<ul>
+<li>Nada do que o goblin diz é conselho médico, jurídico, financeiro ou profissional.</li>
+<li>Em temas de saúde, o goblin informa e liga à fonte; não dá indicações.</li>
+<li>Antes de decidir algo importante, verifique na fonte ou com uma pessoa que saiba.</li>
+<li>O botão «É falso» serve para avisar de um erro.</li>
+</ul>
+<h2>10. A inteligência artificial de cada pessoa</h2>
+<p>O Goblin Helper não traz uma chave de inteligência artificial. Cada pessoa escolhe um modelo que roda no seu computador (como o Ollama), ou um provedor de internet com a própria conta e chave. Esse provedor tem seus próprios termos, sua política de privacidade e, às vezes, custos. Essa relação é entre a pessoa e esse provedor, e não fazemos parte dela. A chave fica só no computador da pessoa.</p>
+<h2>11. Os documentos de cada pessoa</h2>
+<p>Os PDFs que a pessoa adiciona continuam sendo dela. São lidos no computador e o arquivo não é copiado nem enviado. A pessoa é responsável por ter direito de usar o que adiciona. O que o goblin escreve a partir de um documento próprio não vai para a base compartilhada.</p>
+<h2>12. Menores</h2>
+<p>O Goblin Helper é para público geral. Não é dirigido a menores de 13 anos e não coletamos informações deles de forma consciente. Um menor deveria usá-lo com permissão e acompanhamento da mãe, do pai ou do responsável, que decidem quais permissões ligar.</p>
+<p>O goblin não oferece conteúdo sexual, violento ou de outros temas sensíveis, e tem filtros para isso. Os filtros reduzem muito o risco, mas nenhum filtro é perfeito.</p>
+<h2>13. Temas sensíveis</h2>
+<p>Há temas sensíveis da atualidade que o goblin não oferece, a menos que a pessoa os peça de forma explícita, adicionando-os como interesse.</p>
+<h2>14. Atualizações e mudanças deste contrato</h2>
+<p>O programa é atualizado para corrigir erros e adicionar ou mudar funções. Se este contrato mudar, o programa avisa antes de a mudança ser aplicada, com a data e o que muda. Quem continuar usando depois do aviso aceita a mudança; quem não concordar pode deixar de usar e apagar seus dados.</p>
+<p>Uma mudança no que é enviado aos nossos servidores também exige que a pessoa ligue de novo o interruptor correspondente.</p>
+<h2>15. Propriedade do programa</h2>
+<p>O programa, o personagem do goblin, seus desenhos, sons, textos e design são nossos ou de quem nos deu permissão de usá-los, salvo o conteúdo de terceiros do §8. A licença do §3 não transfere nenhum desses direitos.</p>
+<h2>16. Garantia</h2>
+<p>Fazemos o possível para que o Goblin Helper funcione bem, mas ele é entregue «como está». Não podemos garantir que não tenha erros, que funcione em todos os computadores nem que os serviços on-line (a base compartilhada, as wikis, os provedores de IA) estejam sempre disponíveis. Isso não retira os direitos que a lei de defesa do consumidor de cada país dá a quem compra.</p>
+<h2>17. Responsabilidade</h2>
+<p>Na medida em que a lei permitir, não respondemos por danos indiretos nem por perdas que venham de:</p>
+<ul>
+<li>usar ou não poder usar o programa;</li>
+<li>decisões tomadas a partir de uma dica sem verificá-la;</li>
+<li>serviços de outros (Steam, provedores de IA, wikis).</li>
+</ul>
+<p>Nada deste contrato limita a responsabilidade que a lei não permite limitar. Também não retira direitos que a lei do consumidor reconhece: na Argentina, a Lei 24.240 de Defesa do Consumidor considera não escritas as cláusulas que os reduzem.</p>
+<h2>18. Fim da licença</h2>
+<p>A pessoa pode deixar de usar o Goblin Helper quando quiser: desinstala e, se quiser, apaga seus dados. Se alguém não cumprir este contrato, especialmente o §4, a licença termina. Nesse caso, ou se alguém abusar da base compartilhada, podemos deixar de aceitar seus envios.</p>
+<h2>19. Lei aplicável</h2>
+<p>Este contrato é regido pelas leis da República Argentina. Isso não retira de ninguém a proteção que as leis do seu país dão como consumidor, quando essas leis não podem ser afastadas por contrato.</p>
+<h2>20. Contato</h2>
+<p>Para qualquer dúvida sobre este contrato ou sobre os dados: goblinhelpercompany@gmail.com.</p>
+<footer>
+  <p>© 2026 Hallmelyn. Goblin Helper.<br>
+  <a href="index.html">Voltar à política de privacidade</a> ·
+  <a href="mailto:goblinhelpercompany@gmail.com">goblinhelpercompany@gmail.com</a></p>
+</footer>
+</div>
+</body>
+</html>
